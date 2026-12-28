@@ -1,0 +1,80 @@
+{
+  "expo": {
+    "name": "tikmax",
+    "slug": "rbc",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": [
+      "tikmax",
+      "rbc"
+    ],
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.tikmax.app",
+      "icon": "./assets/images/icon.png"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0868B6",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.tikmax.app"
+    },
+    "web": {
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "name": "tikmax",
+      "shortName": "tikmax",
+      "themeColor": "#0A78D0",
+      "backgroundColor": "#F7FBFF",
+      "lang": "fr",
+      "description": "tikmax \u2014 r\u00e9servez votre car interurbain en Afrique francophone. Paiement par mobile money, billet sur WhatsApp."
+    },
+    "locales": {
+      "fr": "./src/i18n/app-locale-fr.json",
+      "en": "./src/i18n/app-locale-en.json"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0868B6",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 220,
+          "dark": {
+            "backgroundColor": "#0A1420",
+            "image": "./assets/images/splash-icon.png"
+          }
+        }
+      ],
+      "expo-web-browser",
+      "expo-localization"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "splash": {
+      "backgroundColor": "#0868B6",
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain"
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "YOUR-EXPO-PROJECT-ID"
+      }
+    },
+    "updates": {
+      "url": "https://u.expo.dev/YOUR-EXPO-PROJECT-ID"
+    }
+  }
+}

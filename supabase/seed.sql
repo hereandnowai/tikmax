@@ -1,0 +1,4 @@
+-- Seed file for local development and Supabase preview branches.
+-- Catalog data (cities, operators, buses, trips, boarding/dropping points) is shipped as
+-- migrations/20260914120300_seed_catalog.sql so production gets it too.
+-- Add test-only rows here if you need them; this file is never applied to production.

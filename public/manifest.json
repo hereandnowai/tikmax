@@ -1,0 +1,17 @@
+{
+  "name": "tikmax",
+  "short_name": "tikmax",
+  "description": "Réservez votre car interurbain en Afrique francophone.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F7FBFF",
+  "theme_color": "#0A78D0",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

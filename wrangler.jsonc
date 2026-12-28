@@ -1,0 +1,19 @@
+{
+  // Static hosting for the tikmax web build on Cloudflare Workers.
+  //
+  // Build:  npx expo export --platform web --clear --output-dir web-build
+  // Deploy: npx wrangler deploy
+  //
+  // Replace the route with a domain owned by your deployment account.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tikmax",
+  "compatibility_date": "2026-09-19",
+  "workers_dev": true,
+  "routes": [
+    { "pattern": "YOUR-DOMAIN.example.com", "custom_domain": true }
+  ],
+  "assets": {
+    "directory": "./web-build",
+    "not_found_handling": "single-page-application"
+  }
+}
